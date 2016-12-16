@@ -1,7 +1,7 @@
 
 # Elevation Checking Application
 
-This application provides a certain location Elevation where Latitude and Longitude values are provided by the user
+This application provides Elevation of a location where Latitude and Longitude values are provided by the user
 
 **Remember to choose Latitude values range (-90, 90) and Longitude (-180,180)**
 
